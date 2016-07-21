@@ -2,8 +2,7 @@ Welcome to the OVHKimsufiBuyer wiki!
 
 If you want to buy a low cost kimsufi, this software can help you :)
 
-
-[https://github.com/bestel74/OVHKimsufiBuyer/blob/master/ovhKimsufiBuyer.png]
+![Sreenshot](https://github.com/bestel74/OVHKimsufiBuyer/blob/master/ovhKimsufiBuyer.png)
 
 
 OVHKimsufiBuyer ask every 'n' seconds if the server you want is available.
